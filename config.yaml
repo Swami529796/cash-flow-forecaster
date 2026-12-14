@@ -1,0 +1,77 @@
+# Settings for cash_forecast.py. Every value here has the same default inside the
+# script, so you only need to keep the lines you want to change.
+# File paths are relative to this file.
+
+files:
+  open_invoices: data/open_invoices.csv     # the receivables ledger today
+  history: data/payment_history.csv         # past invoices with the date each was paid (blank = not paid)
+  customers: data/customers.csv             # optional: customer -> segment
+  outflows: data/outflows.yaml              # scheduled payments: dates or recurrence rules
+
+open_invoice_columns:     # your column name for each field
+  invoice: invoice_no
+  customer: customer
+  amount: amount_rs
+  invoice_date: invoice_date
+  due_date: due_date
+
+history_columns:
+  invoice: invoice_no
+  customer: customer
+  amount: amount_rs
+  invoice_date: invoice_date   # optional; if missing, taken as due date minus default_terms_days
+  due_date: due_date
+  paid_date: paid_date
+
+customer_columns:
+  customer: customer
+  segment: segment
+
+dates:
+  dayfirst: false         # true for 31/12/2026 style dates
+
+cash:
+  as_of: 2026-12-14       # forecast date; week 1 starts on it (blank = day after the latest date in the data)
+  opening_balance: 40000000   # bank balance at the start of the as-of date (Rs)
+  minimum_buffer: 20000000    # the balance the treasurer does not want to go below (Rs)
+
+behaviour:
+  early_days: 28          # payments more than 4 weeks before the due date are counted as 4 weeks early
+  bad_debt_days: 180      # not paid within this many days after the due date = never paid (bad debt)
+  pooling_invoices: 8     # shrinkage: each customer gets 8 'virtual invoices' that behave like its segment
+  half_life_days: 180     # an invoice due 180 days ago counts half as much as one due today
+  recent_days: 180        # window for the 'paying later than before' check
+  trend_alert_days: 15    # flag a customer whose median days late rose by this much
+
+forecast:
+  weeks: 13
+  future_billing: true    # add receipts from invoices not raised yet, at each customer's recent weekly run rate
+  run_rate_weeks: 13      # weeks of recent billing used for that run rate
+  default_terms_days: 30  # credit period used when a customer has no history
+
+simulation:
+  runs: 5000
+  seed: 42
+  shared_delay_sd_days: 0 # one random delay per run for every customer (market-wide slow months); see README
+
+backtest:
+  enabled: true
+  forecast_dates: 8       # how many past dates to forecast from
+  spacing_weeks: 4        # weeks between them (the last is 13 weeks before the as-of date)
+  runs: 1000
+  min_history_weeks: 26   # skip a past date with less history than this before it
+
+collections:
+  top_n: 20
+  sort_by: expected       # expected = biggest expected receipts by the target week; at_risk = biggest amount still uncertain
+
+scenarios:                # the base case is always run first
+  - name: Largest customer pays 30 days later
+    delay_customer: largest     # or a customer name
+    delay_days: 30
+  - name: 20% of receipts slip by 2 weeks
+    slip_pct: 20
+    slip_days: 14
+  - name: Extra outflow Rs 1.5 crore in week 4
+    extra_outflow: 15000000
+    extra_outflow_date: 2027-01-08

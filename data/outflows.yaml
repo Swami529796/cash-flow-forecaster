@@ -1,0 +1,69 @@
+# Scheduled payments for the 13-week cash forecast (amounts in Rs).
+# rule: once (date), dates (list), weekly (weekday, every), monthly (day = 1-31 or last;
+#       months = list to limit it, e.g. [3, 6, 9, 12] for quarterly).
+# Optional on any rule: start, end (only use dates in this range), category,
+#       weekend: previous | next (move a Saturday or Sunday date to a working day).
+
+outflows:
+  - name: Salaries
+    category: Payroll
+    amount: 14800000
+    rule: monthly
+    day: last
+    weekend: previous
+  - name: PF and ESI contributions
+    category: Payroll
+    amount: 1750000
+    rule: monthly
+    day: 15
+    weekend: previous
+  - name: Supplier payment run (raw material, consumables)
+    category: Suppliers
+    amount: 8200000
+    rule: weekly
+    weekday: friday
+  - name: Factory and office rent
+    category: Rent
+    amount: 1350000
+    rule: monthly
+    day: 5
+    weekend: next
+  - name: Term loan EMI (machining centre)
+    category: Loan EMI
+    amount: 2240000
+    rule: monthly
+    day: 10
+    weekend: next
+  - name: GST payment (GSTR-3B)
+    category: Taxes
+    amount: 4600000
+    rule: monthly
+    day: 20
+    weekend: previous
+  - name: TDS deposit
+    category: Taxes
+    amount: 1100000
+    rule: monthly
+    day: 7
+    weekend: previous
+  - name: Electricity and fuel
+    category: Utilities
+    amount: 980000
+    rule: monthly
+    day: 12
+    weekend: next
+  - name: Advance tax instalment
+    category: Taxes
+    amount: 6500000
+    rule: dates
+    dates: [2026-12-15, 2027-03-15]
+  - name: CNC machine final instalment
+    category: Capital expenditure
+    amount: 12500000
+    rule: once
+    date: 2027-01-27
+  - name: Annual insurance premium
+    category: Insurance
+    amount: 2100000
+    rule: once
+    date: 2027-02-10

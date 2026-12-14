@@ -1,0 +1,121 @@
+customer,segment,credit_terms_days,city,accounts_email
+Ashoka Motors Ltd,OEM / large corporate,60,Jamshedpur,accounts.ashokamotorsltd@example.com
+Kalinga Power Systems Ltd,OEM / large corporate,60,Chennai,accounts.kalingapowersystem@example.com
+Tungabhadra Heavy Engineering Ltd,OEM / large corporate,60,Bengaluru,accounts.tungabhadraheavyen@example.com
+Konark Auto Components Ltd,OEM / large corporate,60,Jamshedpur,accounts.konarkautocomponen@example.com
+Brahmaputra Heavy Engineering Ltd,OEM / large corporate,60,Chennai,accounts.brahmaputraheavyen@example.com
+Indus Heavy Engineering Ltd,OEM / large corporate,60,Mumbai,accounts.indusheavyengineer@example.com
+Indus Compressors Ltd,OEM / large corporate,60,Chennai,accounts.induscompressorslt@example.com
+Shree Auto Components Ltd,OEM / large corporate,60,Faridabad,accounts.shreeautocomponent@example.com
+Kalinga Motors Ltd,OEM / large corporate,60,Faridabad,accounts.kalingamotorsltd@example.com
+Saurashtra Pumps Ltd,OEM / large corporate,60,Jamshedpur,accounts.saurashtrapumpsltd@example.com
+Orbit Motors Ltd,OEM / large corporate,60,Pune,accounts.orbitmotorsltd@example.com
+Ellora Auto Components Ltd,OEM / large corporate,60,Nashik,accounts.elloraautocomponen@example.com
+Nilgiri Motors Ltd,OEM / large corporate,60,Rajkot,accounts.nilgirimotorsltd@example.com
+Orbit Compressors Ltd,OEM / large corporate,60,Ludhiana,accounts.orbitcompressorslt@example.com
+Vertex Tractors Ltd,OEM / large corporate,60,Coimbatore,accounts.vertextractorsltd@example.com
+Sabari Heavy Engineering Ltd,OEM / large corporate,60,Bengaluru,accounts.sabariheavyenginee@example.com
+Thar Power Systems Ltd,OEM / large corporate,60,Rajkot,accounts.tharpowersystemslt@example.com
+Summit Compressors Ltd,OEM / large corporate,60,Pune,accounts.summitcompressorsl@example.com
+Awadh Power Systems Ltd,OEM / large corporate,60,Rajkot,accounts.awadhpowersystemsl@example.com
+Lotus Auto Components Ltd,OEM / large corporate,60,Ahmedabad,accounts.lotusautocomponent@example.com
+Marwar Pumps Ltd,OEM / large corporate,60,Nashik,accounts.marwarpumpsltd@example.com
+Summit Heavy Engineering Ltd,OEM / large corporate,60,Nashik,accounts.summitheavyenginee@example.com
+Vijaya Machine Tools Pvt Ltd,Mid-size manufacturer,45,Nagpur,accounts.vijayamachinetools@example.com
+Lotus Engineering Works Pvt Ltd,Mid-size manufacturer,45,Mumbai,accounts.lotusengineeringwo@example.com
+Satpura Machine Tools Pvt Ltd,Mid-size manufacturer,45,Faridabad,accounts.satpuramachinetool@example.com
+Awadh Industries Pvt Ltd,Mid-size manufacturer,45,Rajkot,accounts.awadhindustriespvt@example.com
+Shree Engineering Works Pvt Ltd,Mid-size manufacturer,45,Nagpur,accounts.shreeengineeringwo@example.com
+Saurashtra Engineering Works Pvt Ltd,Mid-size manufacturer,45,Pune,accounts.saurashtraengineer@example.com
+Tapti Valves Pvt Ltd,Mid-size manufacturer,45,Faridabad,accounts.taptivalvespvtltd@example.com
+Godavari Industries Pvt Ltd,Mid-size manufacturer,45,Kolkata,accounts.godavariindustries@example.com
+Sanchi Hydraulics Pvt Ltd,Mid-size manufacturer,45,Chennai,accounts.sanchihydraulicspv@example.com
+Ganga Machine Tools Pvt Ltd,Mid-size manufacturer,45,Ahmedabad,accounts.gangamachinetoolsp@example.com
+Kalinga Hydraulics Pvt Ltd,Mid-size manufacturer,45,Mumbai,accounts.kalingahydraulicsp@example.com
+Awadh Valves Pvt Ltd,Mid-size manufacturer,45,Faridabad,accounts.awadhvalvespvtltd@example.com
+Mahanadi Machine Tools Pvt Ltd,Mid-size manufacturer,45,Bengaluru,accounts.mahanadimachinetoo@example.com
+Bhima Hydraulics Pvt Ltd,Mid-size manufacturer,45,Nashik,accounts.bhimahydraulicspvt@example.com
+Awadh Gears Pvt Ltd,Mid-size manufacturer,45,Mumbai,accounts.awadhgearspvtltd@example.com
+Vertex Industries Pvt Ltd,Mid-size manufacturer,45,Aurangabad,accounts.vertexindustriespv@example.com
+Marwar Gears Pvt Ltd,Mid-size manufacturer,45,Rajkot,accounts.marwargearspvtltd@example.com
+Tungabhadra Fabricators Pvt Ltd,Mid-size manufacturer,45,Nashik,accounts.tungabhadrafabrica@example.com
+Pinnacle Machine Tools Pvt Ltd,Mid-size manufacturer,45,Nashik,accounts.pinnaclemachinetoo@example.com
+Ajanta Hydraulics Pvt Ltd,Mid-size manufacturer,45,Hyderabad,accounts.ajantahydraulicspv@example.com
+Vindhya Machine Tools Pvt Ltd,Mid-size manufacturer,45,Bengaluru,accounts.vindhyamachinetool@example.com
+Pallava Engineering Works Pvt Ltd,Mid-size manufacturer,45,Jamshedpur,accounts.pallavaengineering@example.com
+Kaveri Engineering Works Pvt Ltd,Mid-size manufacturer,45,Nagpur,accounts.kaveriengineeringw@example.com
+Kaveri Machine Tools Pvt Ltd,Mid-size manufacturer,45,Jamshedpur,accounts.kaverimachinetools@example.com
+Thar Fabricators Pvt Ltd,Mid-size manufacturer,45,Aurangabad,accounts.tharfabricatorspvt@example.com
+Zenith Fabricators Pvt Ltd,Mid-size manufacturer,45,Jamshedpur,accounts.zenithfabricatorsp@example.com
+Indus Engineering Works Pvt Ltd,Mid-size manufacturer,45,Pune,accounts.indusengineeringwo@example.com
+Zenith Gears Pvt Ltd,Mid-size manufacturer,45,Pune,accounts.zenithgearspvtltd@example.com
+Orbit Valves Pvt Ltd,Mid-size manufacturer,45,Rajkot,accounts.orbitvalvespvtltd@example.com
+Vijaya Valves Pvt Ltd,Mid-size manufacturer,45,Kolkata,accounts.vijayavalvespvtltd@example.com
+Kanchi Machine Tools Pvt Ltd,Mid-size manufacturer,45,Hyderabad,accounts.kanchimachinetools@example.com
+Shree Industries Pvt Ltd,Mid-size manufacturer,45,Coimbatore,accounts.shreeindustriespvt@example.com
+Summit Hydraulics Pvt Ltd,Mid-size manufacturer,45,Chennai,accounts.summithydraulicspv@example.com
+Malabar Gears Pvt Ltd,Mid-size manufacturer,45,Aurangabad,accounts.malabargearspvtltd@example.com
+Zenith Engineering Works Pvt Ltd,Mid-size manufacturer,45,Pune,accounts.zenithengineeringw@example.com
+Coromandel Hydraulics Pvt Ltd,Mid-size manufacturer,45,Nagpur,accounts.coromandelhydrauli@example.com
+Narmada Machine Tools Pvt Ltd,Mid-size manufacturer,45,Jamshedpur,accounts.narmadamachinetool@example.com
+Pallava Machine Tools Pvt Ltd,Mid-size manufacturer,45,Coimbatore,accounts.pallavamachinetool@example.com
+Summit Sales Corporation,Dealer / distributor,30,Faridabad,accounts.summitsalescorpora@example.com
+Kanchi Agencies,Dealer / distributor,30,Chennai,accounts.kanchiagencies@example.com
+Thar Industrial Supplies,Dealer / distributor,30,Chennai,accounts.tharindustrialsupp@example.com
+Krishna Industrial Supplies,Dealer / distributor,30,Ahmedabad,accounts.krishnaindustrials@example.com
+Satpura Industrial Supplies,Dealer / distributor,30,Indore,accounts.satpuraindustrials@example.com
+Sanchi Sales Corporation,Dealer / distributor,30,Chennai,accounts.sanchisalescorpora@example.com
+Chambal Sales Corporation,Dealer / distributor,30,Mumbai,accounts.chambalsalescorpor@example.com
+Kalinga Distributors LLP,Dealer / distributor,30,Ahmedabad,accounts.kalingadistributor@example.com
+Apex Agencies,Dealer / distributor,30,Mumbai,accounts.apexagencies@example.com
+Hooghly Distributors LLP,Dealer / distributor,30,Coimbatore,accounts.hooghlydistributor@example.com
+Marwar Enterprises,Dealer / distributor,30,Mumbai,accounts.marwarenterprises@example.com
+Kalinga Agencies,Dealer / distributor,30,Ludhiana,accounts.kalingaagencies@example.com
+Chola Agencies,Dealer / distributor,30,Ludhiana,accounts.cholaagencies@example.com
+Kanchi Hardware Mart,Dealer / distributor,30,Aurangabad,accounts.kanchihardwaremart@example.com
+Chambal Industrial Supplies,Dealer / distributor,30,Bengaluru,accounts.chambalindustrials@example.com
+Sanchi Enterprises,Dealer / distributor,30,Aurangabad,accounts.sanchienterprises@example.com
+Unity Distributors LLP,Dealer / distributor,30,Pune,accounts.unitydistributorsl@example.com
+Hooghly Traders,Dealer / distributor,30,Pune,accounts.hooghlytraders@example.com
+Godavari Agencies,Dealer / distributor,30,Ahmedabad,accounts.godavariagencies@example.com
+Maurya Hardware Mart,Dealer / distributor,30,Chennai,accounts.mauryahardwaremart@example.com
+Vijaya Agencies,Dealer / distributor,30,Bengaluru,accounts.vijayaagencies@example.com
+Sahyadri Hardware Mart,Dealer / distributor,30,Hyderabad,accounts.sahyadrihardwarema@example.com
+Sai Distributors LLP,Dealer / distributor,30,Chennai,accounts.saidistributorsllp@example.com
+Vijaya Industrial Supplies,Dealer / distributor,30,Bengaluru,accounts.vijayaindustrialsu@example.com
+Chola Sales Corporation,Dealer / distributor,30,Indore,accounts.cholasalescorporat@example.com
+Unity Sales Corporation,Dealer / distributor,30,Nagpur,accounts.unitysalescorporat@example.com
+Satpura Distributors LLP,Dealer / distributor,30,Ludhiana,accounts.satpuradistributor@example.com
+Bundel Traders,Dealer / distributor,30,Nashik,accounts.bundeltraders@example.com
+Summit Distributors LLP,Dealer / distributor,30,Rajkot,accounts.summitdistributors@example.com
+Deccan Agencies,Dealer / distributor,30,Jamshedpur,accounts.deccanagencies@example.com
+Krishna Sales Corporation,Dealer / distributor,30,Pune,accounts.krishnasalescorpor@example.com
+Kanchi Distributors LLP,Dealer / distributor,30,Rajkot,accounts.kanchidistributors@example.com
+Kanchi Enterprises,Dealer / distributor,30,Chennai,accounts.kanchienterprises@example.com
+Godavari Traders,Dealer / distributor,30,Pune,accounts.godavaritraders@example.com
+Trident Agencies,Dealer / distributor,30,Pune,accounts.tridentagencies@example.com
+Ganga Agencies,Dealer / distributor,30,Coimbatore,accounts.gangaagencies@example.com
+Chola Hardware Mart,Dealer / distributor,30,Bengaluru,accounts.cholahardwaremart@example.com
+Sai Traders,Dealer / distributor,30,Hyderabad,accounts.saitraders@example.com
+Malabar Agencies,Dealer / distributor,30,Bengaluru,accounts.malabaragencies@example.com
+Awadh Hardware Mart,Dealer / distributor,30,Bengaluru,accounts.awadhhardwaremart@example.com
+Unity Hardware Mart,Dealer / distributor,30,Chennai,accounts.unityhardwaremart@example.com
+Vertex Hardware Mart,Dealer / distributor,30,Faridabad,accounts.vertexhardwaremart@example.com
+Trident Traders,Dealer / distributor,30,Coimbatore,accounts.tridenttraders@example.com
+Thar Agencies,Dealer / distributor,30,Hyderabad,accounts.tharagencies@example.com
+Zenith Sales Corporation,Dealer / distributor,30,Indore,accounts.zenithsalescorpora@example.com
+Trident Municipal Water Board,Government / PSU,30,Indore,accounts.tridentmunicipalwa@example.com
+Chambal Ordnance Depot,Government / PSU,30,Faridabad,accounts.chambalordnancedep@example.com
+Tapti Port Trust,Government / PSU,30,Coimbatore,accounts.taptiporttrust@example.com
+Sahyadri State Transport Depot,Government / PSU,30,Hyderabad,accounts.sahyadristatetrans@example.com
+Deccan Railway Workshop,Government / PSU,30,Mumbai,accounts.deccanrailwayworks@example.com
+Brahmaputra Port Trust,Government / PSU,30,Indore,accounts.brahmaputraporttru@example.com
+Bundel State Transport Depot,Government / PSU,30,Bengaluru,accounts.bundelstatetranspo@example.com
+Godavari Municipal Water Board,Government / PSU,30,Ludhiana,accounts.godavarimunicipalw@example.com
+Summit Railway Workshop,Government / PSU,30,Nashik,accounts.summitrailwayworks@example.com
+Hampi Ordnance Depot,Government / PSU,30,Ahmedabad,accounts.hampiordnancedepot@example.com
+Coromandel Ordnance Depot,Government / PSU,30,Coimbatore,accounts.coromandelordnance@example.com
+Orbit Ordnance Depot,Government / PSU,30,Kolkata,accounts.orbitordnancedepot@example.com
+Zenith Power Distribution Co Ltd,Government / PSU,30,Nashik,accounts.zenithpowerdistrib@example.com
+Unity Railway Workshop,Government / PSU,30,Faridabad,accounts.unityrailwayworksh@example.com
+Sanchi State Transport Depot,Government / PSU,30,Coimbatore,accounts.sanchistatetranspo@example.com
